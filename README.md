@@ -94,3 +94,15 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 - **Database:** PostgreSQL
 - **Analysis Tools:** PostgreSQL, DBeaver, PGadmin
 - **Visualization:** ChatGPT
+
+## Credits
+This project was heavily inspired by **Luke Barousse** in his YouTube video:  
+**[SQL for Data Analytics – Intermediate Course + Project](https://www.youtube.com/watch?v=QKIGsShyEsQ)**.  
+
+Luke Barousse’s video served as the foundation for the project idea, including concepts around:  
+- Customer segmentation using SQL  
+- Cohort analysis for retention trends  
+- Churn analysis and customer lifetime value insights  
+
+While the implementation and interpretations in this project are customized and expanded, the original structure and learning approach were derived from Luke Barousse's tutorial.  
+
